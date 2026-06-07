@@ -1,0 +1,58 @@
+# Environment variables
+.env
+common/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+poetry.lock
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project generated data
+clawler/中药/
+clawler/方剂/
+clawler/*.csv
+extract_information/中药_json/
+extract_information/方剂_json/
+方剂_json/
+
+# Logs
+*.log
+logs/
+草稿/
